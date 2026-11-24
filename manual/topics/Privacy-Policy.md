@@ -43,7 +43,7 @@ If you have any questions or concerns about my privacy practices, please contact
 **How to delete or reset your system ID**
 
 The system `id` is automatically (re)created when running the IDE and Extra Tools Pack, Extra Icons, Extra ToolWindow Colorful Icons or Extra IDE Tweaks plugin is installed and enabled. It's located in a file you can freely delete:
-* Windows: `APPDATA\JetBrains\Shared\extra-tools-pack-userid.txt`
+* Windows: `%\APPDATA%\JetBrains\Shared\extra-tools-pack-userid.txt`
 * Linux: `~/.local/share/JetBrains/Shared/extra-tools-pack-userid.txt`
 * macOS: `~/Library/Application Support/JetBrains/Shared/extra-tools-pack-userid.txt`
 
