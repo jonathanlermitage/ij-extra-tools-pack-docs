@@ -3,7 +3,6 @@
 # Perpetual Fallback License
 
 For monthly subscriptions, 12 months of uninterrupted subscription payments qualify you for receiving a perpetual fallback license.
-20% discount for uninterrupted subscription for 2nd year, 40% discount for uninterrupted subscription for 3rd year onwards.
 
 All yearly subscriptions include a perpetual fallback license.
 
