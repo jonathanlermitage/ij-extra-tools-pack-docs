@@ -12,7 +12,7 @@ permissions:
 
 env:
   INSTANCE: 'manual/m'
-  DOCKER_VERSION: '2026.10.0423'
+  DOCKER_VERSION: '2026.11.0531'
 
 jobs:
   build:
